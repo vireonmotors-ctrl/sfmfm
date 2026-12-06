@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Chess Assist</string>
+    <string name="start_analysis">Iniciar análise</string>
+    <string name="stop_analysis">Parar análise</string>
+    <string name="best_move">Melhor jogada</string>
+    <string name="waiting_position">Aguardando posição...</string>
+    <string name="screen_permission">Permitir captura da tela</string>
+    <string name="close">Fechar</string>
+</resources>
